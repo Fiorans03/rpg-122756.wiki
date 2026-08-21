@@ -15,7 +15,7 @@ Benvenuti nella wiki del progetto "L'Alchimista del Dungeon".
 
 ## Informazioni Generali
 
-**Corso:** Metodologie e Programmazione di Giochi  
-**Studente:** [Il Tuo Nome]  
+**Corso:** Modellazione e gestione della conoscenza 
+**Studente:** [Fiorani Nicholas]  
 **Matricola:** 122756  
 **Anno Accademico:** 2025-2026
