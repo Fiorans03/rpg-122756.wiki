@@ -31,6 +31,10 @@ L'Intelligenza Artificiale è stata impiegata **esclusivamente come strumento di
 - Identificazione e correzione di bug
 - Ottimizzazione di algoritmi
 
+### 5. Testing
+- Generazione di test per classi
+- Identificazione e correzione di errori all'interno dei test
+
 ## Lavoro Svolto dallo Studente
 
 Tutte le seguenti attività sono state svolte **autonomamente dallo studente**:
