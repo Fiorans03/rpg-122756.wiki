@@ -12,15 +12,11 @@ La persistenza è gestita attraverso il pattern **Dependency Inversion**. Il `Ga
 
 **GameEngine** (dipende dall'interfaccia)
 
-↓
-
- usa
+↓ usa
 
 **SaveManager** (interfaccia in `persistence/api/`)
 
-↓
- 
-implementa
+↓ implementa
 
 **JsonSaveManager** (implementazione concreta in `persistence/impl/`)
 
@@ -52,8 +48,11 @@ Il metodo `load()` legge il file JSON tramite `FileReader` e lo deserializza in 
 ## 🔄 Cosa Viene Salvato
 
 **Alchemist** → Tutte le statistiche, inventario, livello, XP, debolezze scoperte
+
 **discoveredIngredients** → Ingredienti conosciuti per il libro alchemico
+
 **currentLevelIndex** → Livello corrente del dungeon
+
 **currentRoomId** → Stanza corrente
 
 ## ⚠️ Cosa NON Viene Salvato
