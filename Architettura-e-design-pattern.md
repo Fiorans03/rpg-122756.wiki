@@ -5,11 +5,11 @@
 Il progetto è organizzato in un'architettura a strati che separa nettamente le responsabilità. Ogni strato ha un ruolo ben definito e comunica solo con lo strato immediatamente inferiore:
 
 **UI Layer** (MainFX, ThemeManager) → Solo presentazione grafica JavaFX
-↓
+
 **Game Layer** (GameEngine, CombatSystem, NavigationManager, MapLayoutBuilder) → Logica di gioco
-↓
+
 **Model Layer** (Alchemist, Monster, Item, Room, Dungeon, Inventory) → Dominio puro
-↓
+
 **Persistence Layer** (SaveManager, JsonSaveManager, GameState) → Salvataggio dati
 
 **Vantaggio**: il Model e il Game Layer sono completamente indipendenti da JavaFX. Questo permette di sostituire l'UI (es. con una versione web o mobile) senza toccare la logica di gioco.
@@ -65,12 +65,21 @@ Il sistema di messaggi (`GameEngine.addMessage()` → `MainFX.updateDialog()`) f
 Il progetto è suddiviso nei seguenti package, ognuno con una responsabilità chiara:
 
 **model/entities/** → Entità combattenti (Alchemist, Monster, ActiveEffect, Combatant)
+
 **model/items/** → Oggetti e ingredienti (Item, Ingredient, Potion, PotionEffect)
+
 **model/crafting/** → Sistema alchemico (Recipe, RecipeDatabase, AlchemyBook)
+
 **model/world/** → Struttura del dungeon (Room, DungeonLevel, Dungeon, Direction)
+
 **game/combat/** → Logica combattimento (CombatSystem)
+
 **game/engine/** → Coordinatore (GameEngine)
+
 **game/world/** → Navigazione e mappe (NavigationManager, MapLayoutBuilder, DungeonBuilder)
+
 **persistence/api/** → Interfacce (SaveManager)
+
 **persistence/impl/** → Implementazioni (JsonSaveManager)
+
 **root** → UI (MainFX, ThemeManager, TileConstants)
